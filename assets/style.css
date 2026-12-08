@@ -11,3 +11,11 @@
 @media(max-width:1170px){.feature-art{min-height:490px!important}.hero-mini-stamp{right:-3%;bottom:2%}}
 @media(max-width:930px){.hero-real{max-width:620px;transform:rotate(-1deg)}.hero-art{height:auto!important;min-height:330px;max-width:620px}.feature-art{min-height:440px!important}.hero-mini-stamp{bottom:0;right:3%}}
 @media(max-width:650px){.hero-art{padding:8px 5px!important;min-height:220px;height:auto!important;margin:15px auto 5px}.hero-real-bar{height:35px;padding:0 10px;font-size:7px}.hero-real-caption{font-size:8px;padding:9px 11px}.hero-mini-stamp{font-size:7px;padding:7px 8px;bottom:-5px;right:0}.feature-art{min-height:auto!important;padding:17px 11px!important}.source-gallery{padding:10px;border-radius:10px}.gallery-overline{font-size:7px;margin:3px 1px 8px}.gallery-overline span:last-child{display:none}.gallery-current{font-size:11px}.gallery-tabs{gap:4px;grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-tab{padding:7px;font-size:8px;flex-direction:row;align-items:center}.gallery-tab-index{font-size:8px}.gallery-footnote{font-size:8px!important}.public-safe{font-size:10px;padding:11px}.secondary-card .discord-shot{margin-top:17px}.image-lightbox{padding:65px 8px 15px}.image-lightbox-body{max-height:85vh}.image-lightbox-close{top:9px;right:10px;width:40px;height:40px}.image-lightbox-title{font-size:13px}}
+
+/* Authentic, redacted Discord screenshots */
+.discord-evidence{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px;align-items:start}
+.discord-evidence-item{min-width:0}
+.secondary-card .discord-evidence .discord-shot{margin-top:0;display:block;overflow:hidden;background:#272930;border-radius:12px}
+.discord-evidence .discord-shot img{display:block;width:100%;height:220px;object-fit:contain;object-position:top center;background:#25262c}
+.discord-evidence-caption{display:block;font-size:11px;color:#b7c9cb;margin-top:8px;line-height:1.5}
+@media(max-width:750px){.discord-evidence{grid-template-columns:1fr}.discord-evidence .discord-shot img{height:auto;max-height:350px;object-fit:contain}}

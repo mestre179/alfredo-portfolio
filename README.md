@@ -6,7 +6,8 @@ Static bilingual personal portfolio for GitHub Pages. Open `index.html` to brows
 - `index.html` — English page (automatically routes Spanish browsers to `es/`).
 - `es/index.html` — Spanish page.
 - `assets/style.css`, `assets/script.js` — visual layout, mobile navigation, gallery, image zoom, and locale preference.
-- `assets/screens/*.png` — **reconstructed demonstration images, not screenshots of a running production environment**.
+- `assets/screens/*.png` — accounting application reconstructions (demo data).
+- `assets/screens/*.webp` — redacted authentic user-provided Discord bot screenshots.
 - `assets/Alfredo_Quintero_CV_EN.pdf` / `assets/Alfredo_Quintero_CV_ES.pdf` — resumes; these contain personal contact information.
 
 ## Source grounding and limits
@@ -18,7 +19,7 @@ Visual layout and feature names were adapted from the supplied `virtgold-platfor
 - G2G bot: README and `src/prices.js`, `src/adjust-price.js` — `/precios`, price consultation, market selection, admin pricing adjustments.
 - Gamepass bot: README and `gamepass.py`, `payout_flow.py` — `/assign`, item links, `/close-ticket`, seller payout method request.
 
-All screenshot imagery is a manual visual reconstruction informed by those source modules using **fictional datasets**. The actual Next.js application and Discord bots were not executed because they require authentication, external APIs, real Discord services and database credentials. The screenshots must not be described as direct captures from live software. No source code, real customer data, sensitive credentials, or internal operational prices are in this deliverable.
+The accounting application screenshots are visual reconstructions with **fictional datasets**. The Discord bot images are authentic screenshots supplied by the portfolio owner, edited to obscure user identifiers, links, and pricing information. The actual Next.js application and Discord bots were not executed because they require authentication, external APIs, real Discord services and database credentials. Only the Discord screenshot images originate from actual bot interactions. Do not describe the app images as live captures. No source code, real customer data, sensitive credentials, or internal operational prices are in this deliverable.
 
 ## Language behavior
 - A visitor with a Spanish browser language is redirected from `/` to `/es/`.
